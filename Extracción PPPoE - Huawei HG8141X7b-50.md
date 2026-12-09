@@ -14,7 +14,7 @@ Procedimiento completo para habilitar acceso administrativo local, calcular la c
 
 ---
 
-## 0. Calcular la contraseña CLI (`TELMEX`) desde la etiqueta
+## 0. Calcular la contraseña CLI desde la etiqueta
 
 La cuenta de consola es `TELMEX` y su contraseña corresponde a los **primeros 10 caracteres en mayúsculas del hash MD5** de la clave impresa en la etiqueta trasera de la ONT (ejemplo genérico: `TU_CLAVE_ETIQUETA` $\rightarrow$ `A1B2C3D4E5`).
 
